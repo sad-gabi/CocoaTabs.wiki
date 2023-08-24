@@ -14,7 +14,7 @@ Here you will see some buttons and options that will be described below.
 
 ![Captura de pantalla 2023-08-23 233633](https://github.com/sad-gabi/CocoaTabs/assets/115911859/c32aebbc-14a4-4eba-bdb5-f0fdebc87c94)
 
-The CocoaTabs Conole's GUI:
+The CocoaTabs Console's GUI:
 * **Rows**: Here you can set the number of rows to divide the clicker grid.
 * **Columns**: Here you can set the number of columns to divide the clicker grid.
 * **Grid Position**: This text displays the x and y coordinates of the grid's top left corner.
@@ -32,7 +32,7 @@ The first thing to know, it's that this windows is going to always be on top of 
 
 Here you can draw the grids you create in the console by pressing the **"Draw Grid"** button.
 
-This window helps you to visualize where your mouse is going to click. Do you see the intersections the rows and columns create, that's where this will happen! Including the instersections on the edges.
+This window helps you to visualize where your mouse is going to click. Do you see the intersections the rows and columns create? That's where this will happen! Including the instersections on the edges.
 
 So, if you create a 1x1 grid, since it is actually a square, CocoaTabs will click every corner of the window.
 
