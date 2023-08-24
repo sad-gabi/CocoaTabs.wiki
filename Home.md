@@ -7,5 +7,10 @@ CocoaTabs is a free to use tool, licensed under the [GNU General Public License]
 
 The following documentations will provide you of the resources to download, install and use CocoaTabs.
 
+### Contents:
 
+**[1. Downloading](https://github.com/sad-gabi/CocoaTabs/wiki/Downloading)**
 
+**[2.Installing](https://github.com/sad-gabi/CocoaTabs/wiki/Installing)**
+
+**[3.Using](https://github.com/sad-gabi/CocoaTabs/wiki/Using)**
