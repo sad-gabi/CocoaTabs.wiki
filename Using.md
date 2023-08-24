@@ -39,4 +39,7 @@ So, if you create a 1x1 grid, since it is actually a square, CocoaTabs will clic
 You can move and resize this window to your free will in order to set where the clicks will happen. Just like magic!
 
 
+***
+
+
 ### Now you know everything you have to know. Happy clicking! :)
