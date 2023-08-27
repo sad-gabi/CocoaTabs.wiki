@@ -12,7 +12,7 @@ In order to use CocoaTabs, you will have to learn how this window works. But don
 
 Here you will see some buttons and options that will be described below.
 
-![Captura de pantalla 2023-08-23 233633](https://github.com/sad-gabi/CocoaTabs/assets/115911859/c32aebbc-14a4-4eba-bdb5-f0fdebc87c94)
+![Captura de pantalla 2023-08-27 145507](https://github.com/sad-gabi/CocoaTabs/assets/115911859/d4a6b8c5-2264-4e7b-bf87-bbd41cb55ce8)
 
 The CocoaTabs Console's GUI:
 * **Rows**: Here you can set the number of rows to divide the clicker grid.
@@ -21,12 +21,13 @@ The CocoaTabs Console's GUI:
 * **Draw Grid**: By clicking this button, a new grid will be drawn in the **"CocoaTabs Grid"** window using the parameters you have entered before.
 * **Click Grid**: This button will start the auto-clicking process. **_Don't move your mouse until it's done!_**
 * **Close App**: This has no science. This button will shut down both of the app's windows.
+* **Support Me!**: This button will redirect you to my [Ko-fi](https://ko-fi.com/sadgabi) page.
 
 ## 3. The CocoaTabs Grid
 
 This window is way more simple than the **"CocoaTabs Console"** one. Let's see how it works!
 
-![Captura de pantalla 2023-08-23 233615](https://github.com/sad-gabi/CocoaTabs/assets/115911859/cfa32480-7b28-4154-b145-69af7d1d9a5e)
+![Captura de pantalla 2023-08-27 145646](https://github.com/sad-gabi/CocoaTabs/assets/115911859/ad0c8da4-ec55-47cc-a287-7d080524178b)
 
 The first thing to know, it's that this windows is going to always be on top of any other, so don't get scared when you presence it!
 
@@ -37,7 +38,6 @@ This window helps you to visualize where your mouse is going to click. Do you se
 So, if you create a 1x1 grid, since it is actually a square, CocoaTabs will click every corner of the window.
 
 You can move and resize this window to your free will in order to set where the clicks will happen. Just like magic!
-
 
 ***
 
