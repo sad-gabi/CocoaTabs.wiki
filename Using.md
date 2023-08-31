@@ -1,4 +1,4 @@
-# Using CocoaTabs
+# Using CocoaTabs (v0.1.3)
 
 Now that you have installed CocoaTabs, it's time to learn on how to use it!
 
